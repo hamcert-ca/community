@@ -1,0 +1,32 @@
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a new feature or improvement for hamcert.ca. Search existing ideas first and upvote (👍)
+        instead of posting a duplicate — that's how priority gets decided.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      options:
+        - Accredited Examiner
+        - Exam Candidate
+        - Exam Coordinator
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: What's frustrating, slow, or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What would you like to see instead?
+    validations:
+      required: true

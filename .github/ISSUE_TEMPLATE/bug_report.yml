@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report something that isn't working correctly on hamcert.ca
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. The more detail you give, the faster it can be tracked down.
+        Security or exam-integrity issue? Please use email instead — see SECURITY.md.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      options:
+        - Accredited Examiner
+        - Exam Candidate
+        - Exam Coordinator
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+      placeholder: When I tried to..., I expected..., but instead...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to...
+        2. Click on...
+        3. See error
+  - type: input
+    id: browser
+    attributes:
+      label: Browser / device (if relevant)
+      placeholder: e.g. Chrome on Windows 11, Safari on iPhone
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Screenshots, exam session details, error messages, etc.
