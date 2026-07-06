@@ -1,14 +1,14 @@
 blank_issues_enabled: false
 contact_links:
   - name: 💡 Feature Request / Idea
-    url: https://github.com/OWNER/hamcert-community/discussions/categories/ideas
+    url: https://github.com/hamcert-ca/community/discussions/categories/ideas
     about: Suggest an improvement or upvote an existing idea.
   - name: ❓ Question
-    url: https://github.com/OWNER/hamcert-community/discussions/categories/q-a
+    url: https://github.com/hamcert-ca/community/discussions/categories/q-a
     about: Ask a question about using hamcert.ca.
   - name: ✉️ Email (no GitHub account needed)
     url: mailto:feedback@hamcert.ca?subject=hamcert.ca%20feedback
     about: Prefer not to use GitHub? Email your feedback directly.
   - name: 🔒 Security vulnerability
-    url: https://github.com/OWNER/hamcert-community/blob/main/SECURITY.md
+    url: https://github.com/hamcert-ca/community/blob/main/SECURITY.md
     about: Do not file security issues publicly — see reporting instructions.
